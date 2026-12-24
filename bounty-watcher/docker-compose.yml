@@ -1,0 +1,12 @@
+services:
+  scraper:
+    build:
+      context: ./scraper
+    restart: unless-stopped
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - scraper-data:/data
+
+volumes:
+  scraper-data:

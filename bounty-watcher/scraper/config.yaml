@@ -1,0 +1,23 @@
+{
+  "poll_interval_seconds": 900,
+  "signer_bridge_url": "http://host.docker.internal:8765/requests",
+  "signer_bridge_token": "replace-with-a-long-random-token",
+  "target_chains": ["Avalanche", "Cosmos EVM", "SSV"],
+  "sources": [
+    {
+      "name": "Immunefi",
+      "url": "https://immunefi.com/bug-bounty/",
+      "format": "html"
+    },
+    {
+      "name": "Code4rena",
+      "url": "https://code4rena.com/contests",
+      "format": "html"
+    },
+    {
+      "name": "HackenProof",
+      "url": "https://hackenproof.com/programs",
+      "format": "html"
+    }
+  ]
+}

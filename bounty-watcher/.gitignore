@@ -1,0 +1,3 @@
+*.log
+signer-bridge/state/
+__pycache__/
