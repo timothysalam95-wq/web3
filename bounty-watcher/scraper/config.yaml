@@ -2,6 +2,11 @@
   "poll_interval_seconds": 900,
   "signer_bridge_url": "http://host.docker.internal:8765/requests",
   "signer_bridge_token": "replace-with-a-long-random-token",
+  "ollama": {
+    "enabled": false,
+    "model": "",
+    "url": "http://host.docker.internal:11434/api/generate"
+  },
   "target_chains": ["Avalanche", "Cosmos EVM", "SSV"],
   "sources": [
     {

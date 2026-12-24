@@ -11,6 +11,11 @@ separate host-side signer bridge. The scraper container has no wallet access.
    sources, bridge token, and bridge URL. The default HTML mode finds matching
    linked text; sites that render their program lists dynamically should use a
    public JSON feed instead by setting `format` to `json`.
+   Optional Ollama triage can be enabled by setting `ollama.enabled` to `true`
+   and providing a model already available in your Ollama server. The default
+   endpoint assumes Ollama is running on the Docker host. Its concise summary
+   is included in the n8n finding notification; triage failures are logged and
+   the original finding is still delivered.
 2. Set the same long random token in `scraper/config.yaml` and
    `signer-bridge/config.yaml`. Set `n8n_webhook_url` in the bridge config to
    your n8n webhook.
