@@ -60,3 +60,21 @@ private program data, or sign transactions.
 
 Use the public-source terms and rate limits for each provider. Increase the
 poll interval if a source requests lower traffic.
+
+## Claude Code scraper co-pilot
+
+This branch adds a project-scoped Claude Code skill for public programme-listing research and scraper maintenance. The Awarexone Web3 skills repository is linked as a pinned Git submodule under `vendor/awarexone-web3-skills/`; it remains a separate upstream project and is not copied into the scraper's runtime image.
+
+From the top-level `web3` repository, initialise the pinned reference:
+
+```sh
+git submodule update --init --recursive
+```
+
+Then start Claude Code from this `bounty-watcher` directory:
+
+```sh
+./scripts/claude-copilot.sh
+```
+
+Claude Code will load `CLAUDE.md` and `.claude/skills/bounty-watcher-scraper-copilot/SKILL.md`. The co-pilot is limited to public programme metadata collection and offline parser development. It does not scan programme targets, operate the signer bridge, sign transactions, or run live-chain PoCs. Review proposed source changes and approve any new live source before enabling polling.

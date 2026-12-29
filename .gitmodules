@@ -1,0 +1,3 @@
+[submodule "bounty-watcher/vendor/awarexone-web3-skills"]
+	path = bounty-watcher/vendor/awarexone-web3-skills
+	url = https://github.com/Awarexone/web3-bug-bounty-hunting-ai-skills.git
